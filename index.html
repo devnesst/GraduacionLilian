@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Me gradúo · Lilian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs">
+  <radialGradient id="g-petalo" cx="50%" cy="100%" r="100%">
+    <stop offset="0" stop-color="#9a7cc9"/><stop offset=".35" stop-color="#cdbbe8"/><stop offset="1" stop-color="#f1eafa"/>
+  </radialGradient>
+  <symbol id="birrete" viewBox="0 0 64 64"><path d="M32 12 2 26l30 14 30-14z" fill="currentColor"/><path d="M14 34v12c0 4 8 8 18 8s18-4 18-8V34l-18 8z" fill="currentColor" opacity=".75"/><path d="M60 27v16" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="45" r="3" fill="currentColor"/></symbol>
+</defs></svg>
+
+<div class="acuarela" aria-hidden="true"></div>
+
+<!-- Sobre de bienvenida -->
+<div id="sobre" class="sobre" role="button" tabindex="0" aria-label="Abrir invitación">
+  <div class="carta">
+    <div class="solapa"></div>
+    <div class="sello"><svg><use href="#birrete"/></svg></div>
+  </div>
+  <p>Toca el sobre para abrir</p>
+</div>
+
+<main id="inv" class="oculto">
+
+  <!-- Portada -->
+  <section class="portada">
+    <div class="ovalo">
+      <svg class="icono flota"><use href="#birrete"/></svg>
+      <p class="mini">Save the date</p>
+      <img class="foto" id="foto" alt="Lilian" hidden>
+      <h1 class="script nombre">Lilian</h1>
+      <p class="cursiva">¡me gradúo!</p>
+      <p class="mini fecha">18 · 12 · 2026</p>
+    </div>
+    <svg class="flor fl-a"><use href="#cosmos"/></svg>
+    <svg class="flor fl-b"><use href="#cosmos"/></svg>
+  </section>
+
+  <!-- Mensaje -->
+  <section class="ver">
+    <div class="tarjeta arco">
+      <p class="mini">Join us</p>
+      <h2 class="script medio">Una meta cumplida</h2>
+      <p class="texto">Después de años de esfuerzo, sueños y perseverancia, llegó el momento de cerrar una etapa y comenzar otra. Quiero compartir esta alegría contigo y con quienes más quiero.</p>
+    </div>
+    <svg class="flor fl-c"><use href="#cosmos"/></svg>
+  </section>
+
+  <!-- Cuenta regresiva -->
+  <section class="ver">
+    <div class="tarjeta arco">
+      <h2 class="script medio">Ya falta poco</h2>
+      <p class="mini">La cuenta regresiva comenzó</p>
+      <div id="cuenta" class="cuenta" data-fecha="2026-12-18 20:00:00">
+        <div><b id="d">0</b><span>días</span></div>
+        <div><b id="h">0</b><span>horas</span></div>
+        <div><b id="m">0</b><span>min</span></div>
+        <div><b id="s">0</b><span>seg</span></div>
+      </div>
+      <div class="calendario" aria-label="Calendario de diciembre de 2026">
+        <h3>Diciembre <span>2026</span></h3>
+        <table>
+          <thead><tr><th scope="col">L</th><th scope="col">M</th><th scope="col">X</th><th scope="col">J</th><th scope="col">V</th><th scope="col">S</th><th scope="col">D</th></tr></thead>
+          <tbody>
+            <tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
+            <tr><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
+            <tr><td>14</td><td>15</td><td>16</td><td>17</td><td><time datetime="2026-12-18" aria-label="Viernes 18 de diciembre, día de la celebración">18</time></td><td>19</td><td>20</td></tr>
+            <tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td></tr>
+            <tr><td>28</td><td>29</td><td>30</td><td>31</td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fecha y lugar -->
+  <section class="ver">
+    <div class="tarjeta arco">
+      <h2 class="script medio">Fecha y lugar</h2>
+      <p class="dato">Viernes 18 de diciembre de 2026</p>
+      <p class="dato">20:00 hs</p>
+      <p class="dato">Local del Sr. Jorge Velilla,<br>Pacheco - Carapeguá</p>
+      <a class="boton" href="https://maps.app.goo.gl/NSxPrQx7qtMriYvb8" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+    <svg class="flor fl-d"><use href="#cosmos"/></svg>
+  </section>
+
+  <!-- Invitados -->
+  <section class="ver" id="seccion-personas" hidden>
+    <div class="tarjeta arco invitacion-personas">
+      <p class="cursiva invitado" id="invitado"></p>
+      <h2 class="script medio">Invitación válida para</h2>
+      <p class="personas" aria-live="polite">
+        <span class="personas-numero" id="cantidad">1</span>
+        <span id="etiqueta">persona</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Confirmación -->
+  <section class="ver">
+    <div class="tarjeta arco">
+      <h2 class="script medio">¿Contamos contigo?</h2>
+      <p class="texto">Tu compañía hará este día aún más especial. Te espero con mucho cariño; confirma tu asistencia por WhatsApp.</p>
+      <a class="boton pulso" id="confirmacion" href="https://wa.me/595991587894" target="_blank" rel="noopener">Sí, ahí estaré</a>
+    </div>
+  </section>
+
+  <footer class="ver"><p class="script medio">Gracias por ser parte de mi historia</p></footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
